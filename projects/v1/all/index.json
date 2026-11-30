@@ -9608,9 +9608,9 @@
             "E/22/184": {
                 "name": "Bhagya Karunanayake",
                 "email": "e22184@eng.pdn.ac.lk",
-                "website": "",
+                "website": "https://zerokali20.github.io/zerokali20/",
                 "github": "https://github.com/zerokali20",
-                "linkedin": "www.linkedin.com/in/bhagya-karunanayake-b52085270",
+                "linkedin": "https://www.linkedin.com/in/bhagya-karunanayake-b52085270/",
                 "researchgate": "https://www.researchgate.net/profile/Bhagya-Karunanayake",
                 "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/184",
                 "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22184.jpg",
@@ -15866,6 +15866,20 @@
             "Embedded Systems"
         ]
     },
+    "e23-3yp-Remote-Swarm-Observation-System": {
+        "title": "Remote Swarm Observation System",
+        "description": "A distributed dual-arm observation system for swarm robotics. Overhead cameras track robot locations, directing two coordinated robotic arms to automatically follow targets and stream live, close-up video. It features automated zone handoffs and a wireless web dashboard for remote viewing and manual control.",
+        "category": {
+            "title": "Cyber-Physical Systems Projects",
+            "code": "3yp",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/3yp/e23/Remote-Swarm-Observation-System/",
+        "repo_url": "https://github.com/cepdnaclk/e23-3yp-Remote-Swarm-Observation-System",
+        "page_url": "#",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E23/Remote-Swarm-Observation-System/",
+        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg"
+    },
     "e16-3yp-agribot": {
         "title": "agribot",
         "description": "Autonomous Agricultural Robot",
@@ -17088,20 +17102,6 @@
             "IoT",
             "Mobile Application"
         ]
-    },
-    "e23-3yp-dual-arm-swarm-tracker": {
-        "title": "dual arm swarm tracker",
-        "description": "A distributed dual-arm observation system for swarm robotics. Overhead cameras track robot locations, directing two coordinated robotic arms to automatically follow targets and stream live, close-up video. It features automated zone handoffs and a wireless web dashboard for remote viewing and manual control.",
-        "category": {
-            "title": "Cyber-Physical Systems Projects",
-            "code": "3yp",
-            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
-        },
-        "project_url": "https://projects.ce.pdn.ac.lk/3yp/e23/dual-arm-swarm-tracker/",
-        "repo_url": "https://github.com/cepdnaclk/e23-3yp-dual-arm-swarm-tracker",
-        "page_url": "#",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E23/dual-arm-swarm-tracker/",
-        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg"
     },
     "e19-4yp-A-Behavioural-Plugin-Tool-For-Fake-News-Identification": {
         "title": "A Behavioural Plugin Tool For Fake News Identification",
@@ -36327,9 +36327,9 @@
             "E/22/184": {
                 "name": "Bhagya Karunanayake",
                 "email": "e22184@eng.pdn.ac.lk",
-                "website": "",
+                "website": "https://zerokali20.github.io/zerokali20/",
                 "github": "https://github.com/zerokali20",
-                "linkedin": "www.linkedin.com/in/bhagya-karunanayake-b52085270",
+                "linkedin": "https://www.linkedin.com/in/bhagya-karunanayake-b52085270/",
                 "researchgate": "https://www.researchgate.net/profile/Bhagya-Karunanayake",
                 "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/184",
                 "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22184.jpg",
