@@ -8813,7 +8813,7 @@
     },
     "e21-3yp-Smart-Laser-Distance-Meter": {
         "title": "Smart Laser Distance Meter",
-        "description": "A smart laser distance meter that combines LiDAR and IMU sensing to provide high-accuracy measurements, automatic area and volume calculations, and real-time 2D floor plan generation. The system uses an ESP32 and a mobile app for visualization, storage, and export.",
+        "description": "Handheld ESP32 + TF-Luna LiDAR meter with a Flutter app that builds 2D/3D floor plans with area and volume, AR scanning and PDF/DXF export.",
         "category": {
             "title": "Cyber-Physical Systems Projects",
             "code": "3yp",
