@@ -8,7 +8,63 @@
     },
     "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/project-OrthoSense/",
     "repo_url": "https://github.com/cepdnaclk/e22-3yp-project-OrthoSense",
-    "page_url": "#",
+    "page_url": "https://cepdnaclk.github.io/e22-3yp-project-OrthoSense",
     "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/project-OrthoSense/",
-    "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg"
+    "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
+    "team": {
+        "E/22/237": {
+            "name": "M.F.M. Minhaj Ali",
+            "email": "e22237@eng.pdn.ac.lk",
+            "website": "https://www.thecn.com/MM4918",
+            "github": "https://github.com/Agent-X237",
+            "linkedin": "https://www.linkedin.com/in/minhaj-ali-951945188/",
+            "researchgate": "",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/237",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22237.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e22/237/"
+        },
+        "E/22/032": {
+            "name": "K.D. Ashen",
+            "email": "e22032@eng.pdn.ac.lk",
+            "website": "",
+            "github": "",
+            "linkedin": "",
+            "researchgate": "",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/032",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22032.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e22/032/"
+        },
+        "E/22/228": {
+            "name": "W.M.S. Manujitha",
+            "email": "e22228@eng.pdn.ac.lk",
+            "website": "",
+            "github": "",
+            "linkedin": "",
+            "researchgate": "",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/228",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22228.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e22/228/"
+        },
+        "E/22/280": {
+            "name": "H.C.V. Perera",
+            "email": "e22280@eng.pdn.ac.lk",
+            "website": "",
+            "github": "",
+            "linkedin": "",
+            "researchgate": "",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/280",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22280.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e22/280/"
+        }
+    },
+    "supervisors": {},
+    "tags": [
+        "Embedded Systems",
+        "Edge-AI",
+        "TinyML",
+        "IoT Healthcare",
+        "Biomedical Engineering",
+        "ESP32-S3",
+        "Rehabilitation"
+    ]
 }

@@ -12,6 +12,19 @@
         "page_url": "https://cepdnaclk.github.io/e22-3YP-I.V.I.S",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/I.V.I.S/"
     },
+    "e22-3yp-AgriEye": {
+        "title": "AgriEye",
+        "description": "Low-cost, AI-assisted irrigation and climate controller for greenhouses. ESP32 sensors track soil moisture, temperature, humidity and light, and send data via MQTT to a cloud model that decides when to irrigate, ventilate or cool. Relays switch a water valve and exhaust fan, tested against threshold control over a growing cycle.",
+        "category": {
+            "title": "Cyber-Physical Systems Projects",
+            "code": "3yp",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/AgriEye/",
+        "repo_url": "https://github.com/cepdnaclk/e22-3yp-AgriEye",
+        "page_url": "https://cepdnaclk.github.io/e22-3yp-AgriEye",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/AgriEye/"
+    },
     "e22-3yp-AgriScout": {
         "title": "AgriScout",
         "description": "AgriScout is an AI-powered autonomous agricultural robot that monitors plant health and soil conditions using sensors and computer vision. It combines Raspberry Pi, ESP32, machine learning, and cloud technology to detect potential plant diseases, nutrient deficiencies, and soil problems, helping farmers improve crop monitoring and management.",
@@ -181,6 +194,19 @@
         "page_url": "https://cepdnaclk.github.io/e22-3yp-Syncrobots",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Syncrobots/"
     },
+    "e22-3yp-TriStrike": {
+        "title": "TriStrike",
+        "description": "An ESP32-based adaptive boxing fitness trainer with three sensor-equipped punching targets, LED-guided drills, and Bluetooth connectivity. Tracks punch accuracy, reaction time, and missed targets through a mobile app, adapting training difficulty based on user performance.",
+        "category": {
+            "title": "Cyber-Physical Systems Projects",
+            "code": "3yp",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/TriStrike/",
+        "repo_url": "https://github.com/cepdnaclk/e22-3yp-TriStrike",
+        "page_url": "#",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/TriStrike/"
+    },
     "e22-3yp-Ventra": {
         "title": "Ventra",
         "description": "Ventra is a low-cost, real-time Bag-Valve-Mask (BVM) ventilation feedback and training system using ESP32-S3, airflow and pressure sensors, and an offline dashboard to measure ventilation performance, provide corrective feedback, and support objective manikin-based training and OSCE assessment.",
@@ -230,7 +256,7 @@
         },
         "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/project-OrthoSense/",
         "repo_url": "https://github.com/cepdnaclk/e22-3yp-project-OrthoSense",
-        "page_url": "#",
+        "page_url": "https://cepdnaclk.github.io/e22-3yp-project-OrthoSense",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/project-OrthoSense/"
     }
 }
