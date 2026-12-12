@@ -155,6 +155,19 @@
         "page_url": "https://cepdnaclk.github.io/e22-3yp-RoadEye",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/RoadEye/"
     },
+    "e22-3yp-SisuSafe": {
+        "title": "SisuSafe",
+        "description": "SisuSafe is a smart school uniform badge designed to enhance student safety through indoor location tracking, automatic fall detection, SOS alerts and context-aware voice warnings. A mobile application enables teachers and parents to monitor student safety, receive emergency notifications and respond promptly.",
+        "category": {
+            "title": "Cyber-Physical Systems Projects",
+            "code": "3yp",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/SisuSafe/",
+        "repo_url": "https://github.com/cepdnaclk/e22-3yp-SisuSafe",
+        "page_url": "https://cepdnaclk.github.io/e22-3yp-SisuSafe",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/SisuSafe/"
+    },
     "e22-3yp-Smart_Jaundice": {
         "title": "Smart_Jaundice",
         "description": "Automated Transcutaneous Bilirubin Screening & Digital Recording System",
@@ -193,19 +206,6 @@
         "repo_url": "https://github.com/cepdnaclk/e22-3yp-Syncrobots",
         "page_url": "https://cepdnaclk.github.io/e22-3yp-Syncrobots",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Syncrobots/"
-    },
-    "e22-3yp-TriStrike": {
-        "title": "TriStrike",
-        "description": "An ESP32-based adaptive boxing fitness trainer with three sensor-equipped punching targets, LED-guided drills, and Bluetooth connectivity. Tracks punch accuracy, reaction time, and missed targets through a mobile app, adapting training difficulty based on user performance.",
-        "category": {
-            "title": "Cyber-Physical Systems Projects",
-            "code": "3yp",
-            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
-        },
-        "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/TriStrike/",
-        "repo_url": "https://github.com/cepdnaclk/e22-3yp-TriStrike",
-        "page_url": "#",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/TriStrike/"
     },
     "e22-3yp-Ventra": {
         "title": "Ventra",
