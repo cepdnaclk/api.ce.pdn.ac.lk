@@ -33,7 +33,7 @@
             "html": "https://github.com/cepdnaclk/api.ce.pdn.ac.lk/blob/main/.github/workflows/weekly.yml",
             "badge": "https://github.com/cepdnaclk/api.ce.pdn.ac.lk/workflows/Weekly%20Actions/badge.svg"
         },
-        "status": "FAILLING"
+        "status": "PASS"
     },
     {
         "id": 64410778,
@@ -236,18 +236,6 @@
             "api": "https://api.github.com/repos/cepdnaclk/people.ce.pdn.ac.lk/actions/workflows/334374868",
             "html": "https://github.com/cepdnaclk/people.ce.pdn.ac.lk/actions/workflows/agents/copilot-pull-request-reviewer",
             "badge": "https://github.com/cepdnaclk/people.ce.pdn.ac.lk/actions/workflows/agents/copilot-pull-request-reviewer/badge.svg"
-        },
-        "status": "PASS"
-    },
-    {
-        "id": 230690922,
-        "repository": "people.ce.pdn.ac.lk",
-        "name": "Copilot code review",
-        "state": "active",
-        "urls": {
-            "api": "https://api.github.com/repos/cepdnaclk/people.ce.pdn.ac.lk/actions/workflows/230690922",
-            "html": "https://github.com/cepdnaclk/people.ce.pdn.ac.lk/actions/workflows/copilot-pull-request-reviewer/copilot-pull-request-reviewer",
-            "badge": "https://github.com/cepdnaclk/people.ce.pdn.ac.lk/actions/workflows/copilot-pull-request-reviewer/copilot-pull-request-reviewer/badge.svg"
         },
         "status": "PASS"
     },
