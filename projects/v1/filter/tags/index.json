@@ -997,7 +997,7 @@
             "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/AgriEye/",
             "repo_url": "https://github.com/cepdnaclk/e22-3yp-AgriEye",
             "page_url": "https://cepdnaclk.github.io/e22-3yp-AgriEye",
-            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
+            "thumbnail_url": "https://cepdnaclk.github.io/e22-3yp-AgriEye/data/thumbnail.jpg",
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/AgriEye/"
         }
     ],
@@ -1596,6 +1596,19 @@
             "page_url": "https://cepdnaclk.github.io/e22-co2060-Real-Time-Public-Bus-Tracking-System",
             "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E22/Real-Time-Public-Bus-Tracking-System/"
+        },
+        {
+            "title": "School Management System",
+            "category": {
+                "code": "co2060",
+                "title": "Software Systems Design Project (CO2060)",
+                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/"
+            },
+            "project_url": "https://projects.ce.pdn.ac.lk/co2060/e22/School-Management-System/",
+            "repo_url": "https://github.com/cepdnaclk/e22-co2060-School-Management-System",
+            "page_url": "https://cepdnaclk.github.io/e22-co2060-School-Management-System",
+            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E22/School-Management-System/"
         },
         {
             "title": "School Van Management System",
@@ -3554,6 +3567,21 @@
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E22/bloodmsystem/"
         }
     ],
+    "Database Design": [
+        {
+            "title": "agriculture management system",
+            "category": {
+                "code": "co226",
+                "title": "Database Projects (CO226)",
+                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/"
+            },
+            "project_url": "https://projects.ce.pdn.ac.lk/co226/e19/agriculture-management-system/",
+            "repo_url": "https://github.com/cepdnaclk/e19-co226-agriculture-management-system",
+            "page_url": "https://cepdnaclk.github.io/e19-co226-agriculture-management-system",
+            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co226/thumbnail.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/E19/agriculture-management-system/"
+        }
+    ],
     "Database Management Systems": [
         {
             "title": "ForenSys_",
@@ -5181,6 +5209,19 @@
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Smart_STEM_Experiment_Kit/"
         },
         {
+            "title": "Syncrobots",
+            "category": {
+                "code": "3yp",
+                "title": "Cyber-Physical Systems Projects",
+                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+            },
+            "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/Syncrobots/",
+            "repo_url": "https://github.com/cepdnaclk/e22-3yp-Syncrobots",
+            "page_url": "https://cepdnaclk.github.io/e22-3yp-Syncrobots",
+            "thumbnail_url": "https://cepdnaclk.github.io/e22-3yp-Syncrobots/data/thumbnail.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Syncrobots/"
+        },
+        {
             "title": "Ventra",
             "category": {
                 "code": "3yp",
@@ -6403,6 +6444,19 @@
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co326/E15/Remotely-Controlled-CNC-Robot/"
         },
         {
+            "title": "Number Plate Recognition system",
+            "category": {
+                "code": "co543",
+                "title": "Image Processing Projects (CO543)",
+                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co543/"
+            },
+            "project_url": "https://projects.ce.pdn.ac.lk/co543/e17/Number-Plate-Recognition-system/",
+            "repo_url": "https://github.com/cepdnaclk/e17-co543-Number-Plate-Recognition-system",
+            "page_url": "https://cepdnaclk.github.io/e17-co543-Number-Plate-Recognition-system",
+            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co543/thumbnail.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co543/E17/Number-Plate-Recognition-system/"
+        },
+        {
             "title": "SL Number Plate Detection Group A",
             "category": {
                 "code": "co543",
@@ -7290,6 +7344,19 @@
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E19/Verilog-Code-Generation-With-Variations-Fine-Tuned-Large-Languag-Models/"
         },
         {
+            "title": "Voluntary Computing Operating System",
+            "category": {
+                "code": "4yp",
+                "title": "Undergraduate Research Projects",
+                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+            },
+            "project_url": "https://projects.ce.pdn.ac.lk/4yp/e19/Voluntary-Computing-Operating-System/",
+            "repo_url": "https://github.com/cepdnaclk/e19-4yp-Voluntary-Computing-Operating-System",
+            "page_url": "https://cepdnaclk.github.io/e19-4yp-Voluntary-Computing-Operating-System",
+            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E19/Voluntary-Computing-Operating-System/"
+        },
+        {
             "title": "blockchain based e voting system",
             "category": {
                 "code": "4yp",
@@ -7418,19 +7485,6 @@
             "page_url": "https://cepdnaclk.github.io/e20-4yp-Neuromorphic-Smart-Sensor-for-Autonomous-Underwater-Vehicles",
             "thumbnail_url": "https://cepdnaclk.github.io/e20-4yp-Neuromorphic-Smart-Sensor-for-Autonomous-Underwater-Vehicles/data/thumbnail.jpg",
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E20/Neuromorphic-Smart-Sensor-for-Autonomous-Underwater-Vehicles/"
-        },
-        {
-            "title": "On Chip Online Learning For Neuromorphic Hardware",
-            "category": {
-                "code": "4yp",
-                "title": "Undergraduate Research Projects",
-                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
-            },
-            "project_url": "https://projects.ce.pdn.ac.lk/4yp/e20/On-Chip-Online-Learning-For-Neuromorphic-Hardware/",
-            "repo_url": "https://github.com/cepdnaclk/e20-4yp-On-Chip-Online-Learning-For-Neuromorphic-Hardware",
-            "page_url": "https://cepdnaclk.github.io/e20-4yp-On-Chip-Online-Learning-For-Neuromorphic-Hardware",
-            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
-            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E20/On-Chip-Online-Learning-For-Neuromorphic-Hardware/"
         },
         {
             "title": "Optimizing Communication Efficiency and Latency in Blockchain Enabled FL Systems",
@@ -9064,7 +9118,7 @@
             "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/AgriEye/",
             "repo_url": "https://github.com/cepdnaclk/e22-3yp-AgriEye",
             "page_url": "https://cepdnaclk.github.io/e22-3yp-AgriEye",
-            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
+            "thumbnail_url": "https://cepdnaclk.github.io/e22-3yp-AgriEye/data/thumbnail.jpg",
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/AgriEye/"
         }
     ],
@@ -15174,6 +15228,19 @@
             "page_url": "https://cepdnaclk.github.io/e22-3yp-Ciora",
             "thumbnail_url": "https://cepdnaclk.github.io/e22-3yp-Ciora/data/thumbnail.jpg",
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Ciora/"
+        },
+        {
+            "title": "Syncrobots",
+            "category": {
+                "code": "3yp",
+                "title": "Cyber-Physical Systems Projects",
+                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+            },
+            "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/Syncrobots/",
+            "repo_url": "https://github.com/cepdnaclk/e22-3yp-Syncrobots",
+            "page_url": "https://cepdnaclk.github.io/e22-3yp-Syncrobots",
+            "thumbnail_url": "https://cepdnaclk.github.io/e22-3yp-Syncrobots/data/thumbnail.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Syncrobots/"
         }
     ],
     "Rocket Chip": [
@@ -15900,6 +15967,19 @@
             "page_url": "https://cepdnaclk.github.io/e22-co2060-Real-Time-Public-Bus-Tracking-System",
             "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E22/Real-Time-Public-Bus-Tracking-System/"
+        },
+        {
+            "title": "School Management System",
+            "category": {
+                "code": "co2060",
+                "title": "Software Systems Design Project (CO2060)",
+                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/"
+            },
+            "project_url": "https://projects.ce.pdn.ac.lk/co2060/e22/School-Management-System/",
+            "repo_url": "https://github.com/cepdnaclk/e22-co2060-School-Management-System",
+            "page_url": "https://cepdnaclk.github.io/e22-co2060-School-Management-System",
+            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E22/School-Management-System/"
         },
         {
             "title": "School Van Management System",
@@ -19579,6 +19659,19 @@
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E22/Real-Time-Public-Bus-Tracking-System/"
         },
         {
+            "title": "School Management System",
+            "category": {
+                "code": "co2060",
+                "title": "Software Systems Design Project (CO2060)",
+                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/"
+            },
+            "project_url": "https://projects.ce.pdn.ac.lk/co2060/e22/School-Management-System/",
+            "repo_url": "https://github.com/cepdnaclk/e22-co2060-School-Management-System",
+            "page_url": "https://cepdnaclk.github.io/e22-co2060-School-Management-System",
+            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E22/School-Management-System/"
+        },
+        {
             "title": "School Van Management System",
             "category": {
                 "code": "co2060",
@@ -19941,6 +20034,19 @@
             "page_url": "https://cepdnaclk.github.io/e20-co225-Computer-Engineering-Portal",
             "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co225/thumbnail.jpg",
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co225/E20/Computer-Engineering-Portal/"
+        },
+        {
+            "title": "Number Plate Recognition system",
+            "category": {
+                "code": "co543",
+                "title": "Image Processing Projects (CO543)",
+                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co543/"
+            },
+            "project_url": "https://projects.ce.pdn.ac.lk/co543/e17/Number-Plate-Recognition-system/",
+            "repo_url": "https://github.com/cepdnaclk/e17-co543-Number-Plate-Recognition-system",
+            "page_url": "https://cepdnaclk.github.io/e17-co543-Number-Plate-Recognition-system",
+            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co543/thumbnail.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co543/E17/Number-Plate-Recognition-system/"
         },
         {
             "title": "SL Number Plate Detection Group A",
@@ -20576,6 +20682,21 @@
             "page_url": "https://cepdnaclk.github.io/e19-co225-In-Patient-Management-System-For-a-Hospital",
             "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co225/thumbnail.jpg",
             "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co225/E19/In-Patient-Management-System-For-a-Hospital/"
+        }
+    ],
+    "co226": [
+        {
+            "title": "agriculture management system",
+            "category": {
+                "code": "co226",
+                "title": "Database Projects (CO226)",
+                "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/"
+            },
+            "project_url": "https://projects.ce.pdn.ac.lk/co226/e19/agriculture-management-system/",
+            "repo_url": "https://github.com/cepdnaclk/e19-co226-agriculture-management-system",
+            "page_url": "https://cepdnaclk.github.io/e19-co226-agriculture-management-system",
+            "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co226/thumbnail.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/E19/agriculture-management-system/"
         }
     ],
     "co227": [

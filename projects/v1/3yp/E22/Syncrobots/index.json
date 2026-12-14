@@ -10,5 +10,101 @@
     "repo_url": "https://github.com/cepdnaclk/e22-3yp-Syncrobots",
     "page_url": "https://cepdnaclk.github.io/e22-3yp-Syncrobots",
     "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Syncrobots/",
-    "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg"
+    "thumbnail_url": "https://cepdnaclk.github.io/e22-3yp-Syncrobots/data/thumbnail.jpg",
+    "team": {
+        "E/22/353": {
+            "name": "Gayasha Sandeepa",
+            "email": "e22353@eng.pdn.ac.lk",
+            "website": "",
+            "github": "https://github.com/GayashaSandeepa",
+            "linkedin": "www.linkedin.com/in/gayasha-sandeepa",
+            "researchgate": "",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/353",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22353.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e22/353/"
+        },
+        "E/22/135": {
+            "name": "Thimira Hatharasinghe",
+            "email": "e22135@eng.pdn.ac.lk",
+            "website": "",
+            "github": "",
+            "linkedin": "",
+            "researchgate": "",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/135",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22135.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e22/135/"
+        },
+        "E/22/044": {
+            "name": "Nithika Bandara",
+            "email": "e22044@eng.pdn.ac.lk",
+            "website": "",
+            "github": "https://github.com/NithikaNB",
+            "linkedin": "https://www.linkedin.com/in/nithikanb/",
+            "researchgate": "https://www.researchgate.net/profile/Nithika-Bandara",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/044",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22044.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e22/044/"
+        },
+        "E/22/421": {
+            "name": "Tharindu Weerasinghe",
+            "email": "e22421@eng.pdn.ac.lk",
+            "website": "",
+            "github": "https://github.com/TharinduHimantha",
+            "linkedin": "https://www.linkedin.com/in/tharindu-weerasinghe-b013a7357/",
+            "researchgate": "",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/421",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22421.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e22/421/"
+        }
+    },
+    "supervisors": {
+        "yasodhav@eng.pdn.ac.lk": {
+            "name": "Ms. Yasodha Vimukthi",
+            "email": "yasodhav@eng.pdn.ac.lk",
+            "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/yasodha-vimukthi/",
+            "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/yasodha-vimukthi.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/yasodhav",
+            "website": "#",
+            "linkedin": "https://www.linkedin.com/in/yashodha-vimukthi-586378137/",
+            "researchgate": "#",
+            "google_scholar": "#"
+        },
+        "nuwanjaliyagoda@eng.pdn.ac.lk": {
+            "name": "Nuwan Jaliyagoda",
+            "email": "nuwanjaliyagoda@eng.pdn.ac.lk",
+            "profile_url": "https://people.ce.pdn.ac.lk/",
+            "profile_image": "https://people.ce.pdn.ac.lk//images/staff/temporary-academic-staff/nuwan-jaliyagoda.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/nuwanjaliyagoda",
+            "website": "#",
+            "linkedin": "#",
+            "researchgate": "#",
+            "google_scholar": "#"
+        },
+        "e20254@eng.pdn.ac.lk": {
+            "name": "Kavindu Methpura",
+            "email": "e20254@eng.pdn.ac.lk",
+            "profile_url": "#",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/default.jpg",
+            "api_url": "#",
+            "website": "#",
+            "linkedin": "#",
+            "researchgate": "#",
+            "google_scholar": "#"
+        },
+        "hello@roboticgen.co": {
+            "name": "RoboticGen",
+            "email": "hello@roboticgen.co",
+            "profile_url": "#",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/default.jpg",
+            "api_url": "#",
+            "website": "#",
+            "linkedin": "#",
+            "researchgate": "#",
+            "google_scholar": "#"
+        }
+    },
+    "tags": [
+        "Robotics",
+        "Embedded Systems"
+    ]
 }
