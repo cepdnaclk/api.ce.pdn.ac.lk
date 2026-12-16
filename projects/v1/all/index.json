@@ -28164,6 +28164,25 @@
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/Computational-Modelling-of-Bias-in-Nanopore-DNA-Sequencing/",
         "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg"
     },
+    "e21-4yp-Explainable-AI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions": {
+        "title": "Explainable AI for Predicting and Interpreting Compound Flood Drought Transitions",
+        "description": "Predicting and interpreting drought\u2013flood abrupt alternation (DFAA) in Sri Lanka's Mahaweli River Basin using machine learning with explainable AI. Final Year Project, E/21, Department of Computer Engineering, University of Peradeniya.",
+        "category": {
+            "title": "Undergraduate Research Projects",
+            "code": "4yp",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/4yp/e21/Explainable-AI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/",
+        "repo_url": "https://github.com/cepdnaclk/e21-4yp-Explainable-AI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+        "page_url": "https://cepdnaclk.github.io/e21-4yp-Explainable-AI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/Explainable-AI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/",
+        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+        "team": {},
+        "supervisors": {},
+        "tags": [
+            "Final Year Projects"
+        ]
+    },
     "e11-4yp-HBFT": {
         "title": "HBFT",
         "description": "A new Bredth First Traversal algorithm for large graphs",
@@ -36234,7 +36253,7 @@
         "repo_url": "https://github.com/cepdnaclk/e22-co2060-MediTriage",
         "page_url": "https://cepdnaclk.github.io/e22-co2060-MediTriage",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E22/MediTriage/",
-        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
+        "thumbnail_url": "https://cepdnaclk.github.io/e22-co2060-MediTriage/data/thumbnail.jpg",
         "team": {
             "E/22/044": {
                 "name": "D.M.N.N. Bandara",
@@ -45158,7 +45177,54 @@
         "repo_url": "https://github.com/cepdnaclk/e20-co528-Department-Engagement-and-Career-Platform",
         "page_url": "https://cepdnaclk.github.io/e20-co528-Department-Engagement-and-Career-Platform",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co528/E20/Department-Engagement-and-Career-Platform/",
-        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co528/thumbnail.jpg"
+        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co528/thumbnail.jpg",
+        "team": {
+            "E/20/158": {
+                "name": "Chamuditha Jananga",
+                "email": "e20158@eng.pdn.ac.lk",
+                "website": "https://www.thecn.com/EJ456",
+                "github": "https://github.com/tgcjananga",
+                "linkedin": "https://www.linkedin.com/in/chamuditha-jananga-18bb2a277",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E20/158",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e20/e20158.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e20/158/"
+            },
+            "E/20/248": {
+                "name": "Tharindu Mapagedara",
+                "email": "e20248@eng.pdn.ac.lk",
+                "website": "",
+                "github": "https://github.com/Tharindu09",
+                "linkedin": "https://www.linkedin.com/in/tharindu-mapagedara-6119572a0/",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E20/248",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e20/e20248.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e20/248/"
+            },
+            "E/20/453": {
+                "name": "Janith Yogesh",
+                "email": "e20453@eng.pdn.ac.lk",
+                "website": "",
+                "github": "https://github.com/janithyogesh",
+                "linkedin": "https://www.linkedin.com/in/janith-rathuge-6242a7260",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E20/453",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e20/e20453.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e20/453/"
+            },
+            "E/20/300": {
+                "name": "Tharushika Prasadinie",
+                "email": "e20300@eng.pdn.ac.lk",
+                "website": "",
+                "github": "",
+                "linkedin": "https://www.linkedin.com/in/h-a-m-t-prasadinie-29a13a261?trk=blended-typeahead",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E20/300",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e20/e20300.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e20/300/"
+            }
+        },
+        "supervisors": {}
     },
     "e20-co528-MarkdownPreviewer": {
         "title": "MarkdownPreviewer",
