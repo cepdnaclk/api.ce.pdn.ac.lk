@@ -28183,6 +28183,85 @@
             "Final Year Projects"
         ]
     },
+    "e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions": {
+        "title": "XAI for Predicting and Interpreting Compound Flood Drought Transitions",
+        "description": "Explainable AI framework using Random Forest, XGBoost, and LSTM to predict compound flood\u2013drought transitions from historical hydro-climatic records and antecedent catchment states (soil moisture, prior streamflow), interpreted via SHAP, PDP, and ALE.",
+        "category": {
+            "title": "Undergraduate Research Projects",
+            "code": "4yp",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/4yp/e21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/",
+        "repo_url": "https://github.com/cepdnaclk/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+        "page_url": "https://cepdnaclk.github.io/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/",
+        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+        "team": {
+            "E/21/124": {
+                "name": "E.M.D.A. Ekanayake",
+                "email": "e21124@eng.pdn.ac.lk",
+                "website": "",
+                "github": "https://github.com/Anji-001",
+                "linkedin": "",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/124",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21124.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e21/124/"
+            },
+            "E/21/193": {
+                "name": "B.V.N. Jayasinghe",
+                "email": "e21193@eng.pdn.ac.lk",
+                "website": "",
+                "github": "",
+                "linkedin": "",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/193",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21193.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e21/193/"
+            },
+            "E/21/325": {
+                "name": "W.B.R. Rashmika",
+                "email": "e21325@eng.pdn.ac.lk",
+                "website": "",
+                "github": "https://github.com/Ravindur02/Ravindu-Rashmika-",
+                "linkedin": "https://www.linkedin.com/in/ravindu-rashmika-816837263/",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/325",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21325.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e21/325/"
+            }
+        },
+        "supervisors": {
+            "upuljm@eng.pdn.ac.lk": {
+                "name": "Dr. Upul Jayasinghe",
+                "email": "upuljm@eng.pdn.ac.lk",
+                "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/upul-jayasinghe/",
+                "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/upul-jayasinghe.jpg",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/upuljm",
+                "website": "#",
+                "linkedin": "https://www.linkedin.com/in/upuljm/",
+                "researchgate": "https://www.researchgate.net/profile/Upul-Jayasinghe",
+                "google_scholar": "https://scholar.google.ch/citations?user=9nBn4b0AAAAJ"
+            },
+            "ouri@eng.pdn.ac.lk": {
+                "name": "Dr. M.M.G.T. De Silva",
+                "email": "ouri@eng.pdn.ac.lk",
+                "profile_url": "#",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/default.jpg",
+                "api_url": "#",
+                "website": "#",
+                "linkedin": "#",
+                "researchgate": "#",
+                "google_scholar": "#"
+            }
+        },
+        "tags": [
+            "Final Year Projects",
+            "Explainable AI",
+            "Machine Learning",
+            "Hydrology"
+        ]
+    },
     "e11-4yp-HBFT": {
         "title": "HBFT",
         "description": "A new Bredth First Traversal algorithm for large graphs",
@@ -38501,7 +38580,7 @@
         "repo_url": "https://github.com/cepdnaclk/e23-co2060-NexClinic",
         "page_url": "https://cepdnaclk.github.io/e23-co2060-NexClinic",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E23/NexClinic/",
-        "thumbnail_url": "https://cepdnaclk.github.io/e23-co2060-NexClinic/data/thumbnail.jpg",
+        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
         "team": {
             "E/23/336": {
                 "name": "S.M.D.S.B. Samarakoon",
