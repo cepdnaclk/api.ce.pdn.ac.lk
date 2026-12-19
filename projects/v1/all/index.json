@@ -397,71 +397,7 @@
         "repo_url": "https://github.com/cepdnaclk/e19-co226-E-Commerce-Website",
         "page_url": "https://cepdnaclk.github.io/e19-co226-E-Commerce-Website",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/E19/E-Commerce-Website/",
-        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co226/thumbnail.jpg",
-        "team": {
-            "E/19/413": {
-                "name": "Viduranga G.G.N.",
-                "email": "e19413@eng.pdn.ac.lk",
-                "website": "",
-                "github": "",
-                "linkedin": "",
-                "researchgate": "",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E19/413",
-                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e19/e19413.jpg",
-                "profile_url": "https://people.ce.pdn.ac.lk/students/e19/413/"
-            },
-            "E/19/349": {
-                "name": "Sandaruwan K.G.S.T.",
-                "email": "e19349@eng.pdn.ac.lk",
-                "website": "",
-                "github": "",
-                "linkedin": "",
-                "researchgate": "",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E19/349",
-                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e19/e19349.jpg",
-                "profile_url": "https://people.ce.pdn.ac.lk/students/e19/349/"
-            },
-            "E/19/170": {
-                "name": "Jayawardhana K.N.N.",
-                "email": "e19170@eng.pdn.ac.lk",
-                "website": "",
-                "github": "",
-                "linkedin": "",
-                "researchgate": "",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E19/170",
-                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e19/e19170.jpg",
-                "profile_url": "https://people.ce.pdn.ac.lk/students/e19/170/"
-            }
-        },
-        "supervisors": {
-            "manjula.sandirigama@eng.pdn.ac.lk": {
-                "name": "Prof. Manjula Sandirigama",
-                "email": "manjula.sandirigama@eng.pdn.ac.lk",
-                "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/manjula-sandirigama/",
-                "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/manjula-sandirigama.jpg",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/manjula.sandirigama",
-                "website": "#",
-                "linkedin": "https://lk.linkedin.com/in/manjula-sandirigama-0622784",
-                "researchgate": "#",
-                "google_scholar": "https://scholar.google.com/citations?hl=en&user=qpmlrL0AAAAJ"
-            },
-            "kamalanath@eng.pdn.ac.lk": {
-                "name": "Prof. Kamalanath Samarakoon",
-                "email": "kamalanath@eng.pdn.ac.lk",
-                "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/kamalanath-samarakoon/",
-                "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/kamalanath-samarakoon.png",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/kamalanath",
-                "website": "#",
-                "linkedin": "https://www.linkedin.com/in/kamalanath-samarakoon-7188549/",
-                "researchgate": "https://www.researchgate.net/profile/Kamalanath-Samarakoon",
-                "google_scholar": "https://scholar.google.com/citations?user=DsG-K0sAAAAJ&hl=en"
-            }
-        },
-        "tags": [
-            "Web",
-            "E Commerce",
-            "Online Store"
-        ]
+        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co226/thumbnail.jpg"
     },
     "e19-co226-Election_Data_Base_Management_System": {
         "title": "Election_Data_Base_Management_System",
@@ -40906,6 +40842,123 @@
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/E22/Tira-miss-u-Fabric_Defect_Detection_Using_NNs/",
         "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co542/thumbnail.jpg"
     },
+    "e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10": {
+        "title": "Air Pollution Prediction Pipeline CO5420 Group 10",
+        "description": "A leakage-safe deep learning (RNN) pipeline implemented using an ensemble of LSTM and GRU for one-hour-ahead PM2.5 air pollution forecasting across 12 Beijing monitoring stations using 24-hour multi-pollutant, meteorological, and cyclical temporal windows.",
+        "category": {
+            "title": "Neural Networks Projects (CO542)",
+            "code": "co542",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/co542/e23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/",
+        "repo_url": "https://github.com/cepdnaclk/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+        "page_url": "#",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/E23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/",
+        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co542/thumbnail.jpg"
+    },
+    "e23-co542-Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks": {
+        "title": "Fabric Defect Detection and Localisation Using Deep Neural Networks",
+        "description": "This CO5420 project automates fabric defect detection to replace error-prone manual inspection using the AITEX database. Handling extreme image dimensions via patch-based processing, we benchmark GLCM/SVM models against CNNs for classification. Finally, we contrast supervised U-Net and unsupervised Autoencoders for precise defect localization.",
+        "category": {
+            "title": "Neural Networks Projects (CO542)",
+            "code": "co542",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/co542/e23/Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks/",
+        "repo_url": "https://github.com/cepdnaclk/e23-co542-Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks",
+        "page_url": "https://cepdnaclk.github.io/e23-co542-Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/E23/Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks/",
+        "thumbnail_url": "https://cepdnaclk.github.io/e23-co542-Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks/data/thumbnail.jpg",
+        "team": {
+            "E/23/076": {
+                "name": "M.T. Dineth",
+                "email": "e23076@eng.pdn.ac.lk",
+                "website": "",
+                "github": "https://github.com/tdineth",
+                "linkedin": "https://www.linkedin.com/in/theekshana-dineth-8675b7311/",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/076",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23076.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e23/076/"
+            },
+            "E/23/266": {
+                "name": "H.M.U.A. Perera",
+                "email": "e23266@eng.pdn.ac.lk",
+                "website": "",
+                "github": "https://github.com/abhi-perera",
+                "linkedin": "https://www.linkedin.com/in/uduli-abhimani-b31329355/",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/266",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23266.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e23/266/"
+            },
+            "E/23/317": {
+                "name": "R.M.S.N. Rathnayake",
+                "email": "e23317@eng.pdn.ac.lk",
+                "website": "",
+                "github": "",
+                "linkedin": "",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/317",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23317.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e23/317/"
+            },
+            "E/23/387": {
+                "name": "K. Srikaran",
+                "email": "e23387@eng.pdn.ac.lk",
+                "website": "",
+                "github": "",
+                "linkedin": "",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/387",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23387.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e23/387/"
+            },
+            "E/23/430": {
+                "name": "K.W.H.N. Weerasinghe",
+                "email": "e23430@eng.pdn.ac.lk",
+                "website": "",
+                "github": "",
+                "linkedin": "",
+                "researchgate": "",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/430",
+                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23430.jpg",
+                "profile_url": "https://people.ce.pdn.ac.lk/students/e23/430/"
+            }
+        },
+        "supervisors": {
+            "damayanthiherath@eng.pdn.ac.lk": {
+                "name": "Dr. Damayanthi Herath",
+                "email": "damayanthiherath@eng.pdn.ac.lk",
+                "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/damayanthi-herath/",
+                "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/damayanthi-herath.jpg",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/damayanthiherath",
+                "website": "#",
+                "linkedin": "https://www.linkedin.com/in/damayanthi-herath/",
+                "researchgate": "https://www.researchgate.net/profile/Damayanthi-Herath",
+                "google_scholar": "https://scholar.google.com/citations?user=G2jUV5IAAAAJ&hl=en"
+            },
+            "sampath@eng.pdn.ac.lk": {
+                "name": "Dr. Sampath Deegalla",
+                "email": "sampath@eng.pdn.ac.lk",
+                "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/sampath-deegalla/",
+                "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/sampath-deegalla.jpg",
+                "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/sampath",
+                "website": "#",
+                "linkedin": "https://www.linkedin.com/in/dsdeegalla",
+                "researchgate": "https://www.researchgate.net/profile/Sampath-Deegalla-2",
+                "google_scholar": "https://scholar.google.com/citations?user=QDoeGtYAAAAJ&hl=en"
+            }
+        },
+        "tags": [
+            "Deep Learning",
+            "Computer Vision",
+            "CNN",
+            "Transfer Learning",
+            "Image Segmentation",
+            "Anomaly Detection"
+        ]
+    },
     "e20-co542-Air-Quality-Analyser": {
         "title": "Air Quality Analyser",
         "description": "Air pollution is a growing concern worldwide and affects human health, ecosystems, and climate. Air quality prediction is an efficient tool for mitigating risks and decision-making. This project is going to design a hybrid approach for better air quality forecasting.",
@@ -41653,109 +41706,6 @@
             }
         },
         "supervisors": {}
-    },
-    "e23-co542-Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks": {
-        "title": "Fabric Defect Detection and Localisation Using Deep Neural Networks",
-        "description": "This CO5420 project automates fabric defect detection to replace error-prone manual inspection using the AITEX database. Handling extreme image dimensions via patch-based processing, we benchmark GLCM/SVM models against CNNs for classification. Finally, we contrast supervised U-Net and unsupervised Autoencoders for precise defect localization.",
-        "category": {
-            "title": "Neural Networks Projects (CO542)",
-            "code": "co542",
-            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/"
-        },
-        "project_url": "https://projects.ce.pdn.ac.lk/co542/e23/Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks/",
-        "repo_url": "https://github.com/cepdnaclk/e23-co542-Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks",
-        "page_url": "https://cepdnaclk.github.io/e23-co542-Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/E23/Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks/",
-        "thumbnail_url": "https://cepdnaclk.github.io/e23-co542-Fabric-Defect-Detection-and-Localisation-Using-Deep-Neural-Networks/data/thumbnail.jpg",
-        "team": {
-            "E/23/076": {
-                "name": "M.T. Dineth",
-                "email": "e23076@eng.pdn.ac.lk",
-                "website": "",
-                "github": "https://github.com/tdineth",
-                "linkedin": "https://www.linkedin.com/in/theekshana-dineth-8675b7311/",
-                "researchgate": "",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/076",
-                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23076.jpg",
-                "profile_url": "https://people.ce.pdn.ac.lk/students/e23/076/"
-            },
-            "E/23/266": {
-                "name": "H.M.U.A. Perera",
-                "email": "e23266@eng.pdn.ac.lk",
-                "website": "",
-                "github": "https://github.com/abhi-perera",
-                "linkedin": "https://www.linkedin.com/in/uduli-abhimani-b31329355/",
-                "researchgate": "",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/266",
-                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23266.jpg",
-                "profile_url": "https://people.ce.pdn.ac.lk/students/e23/266/"
-            },
-            "E/23/317": {
-                "name": "R.M.S.N. Rathnayake",
-                "email": "e23317@eng.pdn.ac.lk",
-                "website": "",
-                "github": "",
-                "linkedin": "",
-                "researchgate": "",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/317",
-                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23317.jpg",
-                "profile_url": "https://people.ce.pdn.ac.lk/students/e23/317/"
-            },
-            "E/23/387": {
-                "name": "K. Srikaran",
-                "email": "e23387@eng.pdn.ac.lk",
-                "website": "",
-                "github": "",
-                "linkedin": "",
-                "researchgate": "",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/387",
-                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23387.jpg",
-                "profile_url": "https://people.ce.pdn.ac.lk/students/e23/387/"
-            },
-            "E/23/430": {
-                "name": "K.W.H.N. Weerasinghe",
-                "email": "e23430@eng.pdn.ac.lk",
-                "website": "",
-                "github": "",
-                "linkedin": "",
-                "researchgate": "",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/430",
-                "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23430.jpg",
-                "profile_url": "https://people.ce.pdn.ac.lk/students/e23/430/"
-            }
-        },
-        "supervisors": {
-            "damayanthiherath@eng.pdn.ac.lk": {
-                "name": "Dr. Damayanthi Herath",
-                "email": "damayanthiherath@eng.pdn.ac.lk",
-                "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/damayanthi-herath/",
-                "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/damayanthi-herath.jpg",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/damayanthiherath",
-                "website": "#",
-                "linkedin": "https://www.linkedin.com/in/damayanthi-herath/",
-                "researchgate": "https://www.researchgate.net/profile/Damayanthi-Herath",
-                "google_scholar": "https://scholar.google.com/citations?user=G2jUV5IAAAAJ&hl=en"
-            },
-            "sampath@eng.pdn.ac.lk": {
-                "name": "Dr. Sampath Deegalla",
-                "email": "sampath@eng.pdn.ac.lk",
-                "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/sampath-deegalla/",
-                "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/sampath-deegalla.jpg",
-                "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/sampath",
-                "website": "#",
-                "linkedin": "https://www.linkedin.com/in/dsdeegalla",
-                "researchgate": "https://www.researchgate.net/profile/Sampath-Deegalla-2",
-                "google_scholar": "https://scholar.google.com/citations?user=QDoeGtYAAAAJ&hl=en"
-            }
-        },
-        "tags": [
-            "Deep Learning",
-            "Computer Vision",
-            "CNN",
-            "Transfer Learning",
-            "Image Segmentation",
-            "Anomaly Detection"
-        ]
     },
     "e14-co542-balancing-an-inverted-pendulum-using-a-neural-network": {
         "title": "balancing an inverted pendulum using a neural network",
@@ -46494,6 +46444,20 @@
         "repo_url": "https://github.com/cepdnaclk/e22-co502-RV32IM-pipeline-implementation-group-13",
         "page_url": "#",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co502/E22/RV32IM-pipeline-implementation-group-13/",
+        "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co502/thumbnail.jpg"
+    },
+    "e22-co502-RV32IM_Pipelined_Processor_Group-15": {
+        "title": "RV32IM_Pipelined_Processor_Group 15",
+        "description": "32-bit pipelined CPU implementation with custom assembler, memory/ cache integration, NOP-scheduled baselines, and data/control hazard handling.",
+        "category": {
+            "title": "Advanced Computer Architecture (CO502)",
+            "code": "co502",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co502/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/co502/e22/RV32IM_Pipelined_Processor_Group-15/",
+        "repo_url": "https://github.com/cepdnaclk/e22-co502-RV32IM_Pipelined_Processor_Group-15",
+        "page_url": "#",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co502/E22/RV32IM_Pipelined_Processor_Group-15/",
         "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co502/thumbnail.jpg"
     },
     "e20-co502-RV32IM-pipeline-implementation-group-2": {
