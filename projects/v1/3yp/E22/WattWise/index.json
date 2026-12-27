@@ -1,19 +1,19 @@
 {
-    "title": "I.V.I.S",
+    "title": "WattWise",
     "description": "A smart adaptive IoT medical air bed overlay using real-time pressure & thermal spatial mapping, dynamic pneumatic actuation, and automated safety overrides to prevent pressure ulcers.",
     "category": {
         "title": "Cyber-Physical Systems Projects",
         "code": "3yp",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
     },
-    "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/I.V.I.S/",
-    "repo_url": "https://github.com/cepdnaclk/e22-3YP-I.V.I.S",
-    "page_url": "https://cepdnaclk.github.io/e22-3YP-I.V.I.S",
-    "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/I.V.I.S/",
-    "thumbnail_url": "https://cepdnaclk.github.io/e22-3YP-I.V.I.S/data/thumbnail.jpg",
+    "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/WattWise/",
+    "repo_url": "https://github.com/cepdnaclk/e22-3YP-WattWise",
+    "page_url": "https://cepdnaclk.github.io/e22-3YP-WattWise",
+    "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/WattWise/",
+    "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
     "team": {
         "E/22/330": {
-            "name": "R.Shathursima",
+            "name": "R. Shathursima",
             "email": "e22330@eng.pdn.ac.lk",
             "website": "",
             "github": "",
@@ -23,19 +23,8 @@
             "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22330.jpg",
             "profile_url": "https://people.ce.pdn.ac.lk/students/e22/330/"
         },
-        "E/22/373": {
-            "name": "L.Sharmilan",
-            "email": "e22373@eng.pdn.ac.lk",
-            "website": "",
-            "github": "",
-            "linkedin": "",
-            "researchgate": "",
-            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/373",
-            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22373.jpg",
-            "profile_url": "https://people.ce.pdn.ac.lk/students/e22/373/"
-        },
         "E/22/385": {
-            "name": "S.Sulaxshan",
+            "name": "S. Sulakshan",
             "email": "e22385@eng.pdn.ac.lk",
             "website": "",
             "github": "",
@@ -45,8 +34,19 @@
             "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22385.jpg",
             "profile_url": "https://people.ce.pdn.ac.lk/students/e22/385/"
         },
+        "E/22/373": {
+            "name": "L. Sharmilan",
+            "email": "e22373@eng.pdn.ac.lk",
+            "website": "",
+            "github": "",
+            "linkedin": "",
+            "researchgate": "",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/373",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22373.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e22/373/"
+        },
         "E/22/193": {
-            "name": "S.Kishonithan",
+            "name": "S. Kishonithan",
             "email": "e22193@eng.pdn.ac.lk",
             "website": "",
             "github": "",
@@ -73,7 +73,8 @@
     "tags": [
         "Embedded Systems",
         "IoT",
-        "Healthcare",
+        "Intelligent Energy Management",
+        "Adaptive Control",
         "Web"
     ]
 }
