@@ -129,6 +129,19 @@
         "page_url": "https://cepdnaclk.github.io/e22-3yp-NETH",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/NETH/"
     },
+    "e22-3yp-Pulse-Care": {
+        "title": "Pulse Care",
+        "description": "An embedded, movement-aware ECG monitoring system using ESP32, signal processing, and lightweight deep learning for real-time arrhythmia detection.",
+        "category": {
+            "title": "Cyber-Physical Systems Projects",
+            "code": "3yp",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/Pulse-Care/",
+        "repo_url": "https://github.com/cepdnaclk/e22-3yp-Pulse-Care",
+        "page_url": "https://cepdnaclk.github.io/e22-3yp-Pulse-Care",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Pulse-Care/"
+    },
     "e22-3yp-RideTrace": {
         "title": "RideTrace",
         "description": "RideTrace: A modular, phone-independent ESP32 IoT motorcycle safety, live telemetry, and emission pre-check platform.",
