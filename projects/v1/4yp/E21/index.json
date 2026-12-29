@@ -38,6 +38,19 @@
         "page_url": "https://cepdnaclk.github.io/e21-4yp-Explainable-AI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/Explainable-AI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/"
     },
+    "e21-4yp-Linux-Telemetry-Acquisition-Duration": {
+        "title": "Linux Telemetry Acquisition Duration",
+        "description": "An empirical study of actual Linux diagnostic telemetry acquisition duration, diagnostic quality and measured cost under controlled PostgreSQL bottleneck states using Linux counters, PSI, eBPF and ftrace.",
+        "category": {
+            "title": "Undergraduate Research Projects",
+            "code": "4yp",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+        },
+        "project_url": "https://projects.ce.pdn.ac.lk/4yp/e21/Linux-Telemetry-Acquisition-Duration/",
+        "repo_url": "https://github.com/cepdnaclk/e21-4yp-Linux-Telemetry-Acquisition-Duration",
+        "page_url": "https://cepdnaclk.github.io/e21-4yp-Linux-Telemetry-Acquisition-Duration",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/Linux-Telemetry-Acquisition-Duration/"
+    },
     "e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions": {
         "title": "XAI for Predicting and Interpreting Compound Flood Drought Transitions",
         "description": "Explainable AI framework using Random Forest, XGBoost, and LSTM to predict compound flood\u2013drought transitions from historical hydro-climatic records and antecedent catchment states (soil moisture, prior streamflow), interpreted via SHAP, PDP, and ALE.",

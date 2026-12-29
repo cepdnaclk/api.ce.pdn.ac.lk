@@ -1,0 +1,54 @@
+{
+    "title": "Linux Telemetry Acquisition Duration",
+    "description": "An empirical study of actual Linux diagnostic telemetry acquisition duration, diagnostic quality and measured cost under controlled PostgreSQL bottleneck states using Linux counters, PSI, eBPF and ftrace.",
+    "category": {
+        "title": "Undergraduate Research Projects",
+        "code": "4yp",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+    },
+    "project_url": "https://projects.ce.pdn.ac.lk/4yp/e21/Linux-Telemetry-Acquisition-Duration/",
+    "repo_url": "https://github.com/cepdnaclk/e21-4yp-Linux-Telemetry-Acquisition-Duration",
+    "page_url": "https://cepdnaclk.github.io/e21-4yp-Linux-Telemetry-Acquisition-Duration",
+    "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/Linux-Telemetry-Acquisition-Duration/",
+    "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+    "team": {
+        "E/21/386": {
+            "name": "Sivasuthan Jeganathan",
+            "email": "e21386@eng.pdn.ac.lk",
+            "website": "",
+            "github": "",
+            "linkedin": "",
+            "researchgate": "",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/386",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21386.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e21/386/"
+        },
+        "E/21/214": {
+            "name": "Kartheepan Ketheeswaran",
+            "email": "e21214@eng.pdn.ac.lk",
+            "website": "",
+            "github": "https://github.com/Karthee192",
+            "linkedin": "https://www.linkedin.com/in/kartheepan-ketheeswaran-ba0293334/",
+            "researchgate": "",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/214",
+            "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21214.jpg",
+            "profile_url": "https://people.ce.pdn.ac.lk/students/e21/214/"
+        }
+    },
+    "supervisors": {
+        "asithab@eng.pdn.ac.lk": {
+            "name": "Dr. Asitha Bandaranayake",
+            "email": "asithab@eng.pdn.ac.lk",
+            "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/asitha-bandaranayake/",
+            "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/asitha-bandaranayake.jpg",
+            "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/asithab",
+            "website": "#",
+            "linkedin": "https://www.linkedin.com/in/asithab/",
+            "researchgate": "https://www.researchgate.net/profile/Asitha-Bandaranayake-3",
+            "google_scholar": "https://scholar.google.com/citations?hl=en&user=sf6MaF4AAAAJ"
+        }
+    },
+    "tags": [
+        "Final Year Projects"
+    ]
+}
