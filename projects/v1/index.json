@@ -1,12 +1,4 @@
 {
-    "4yp": {
-        "code": "4yp",
-        "title": "Undergraduate Research Projects",
-        "description": "Research projects carried out by final year Computer Engineering students as part of coursework",
-        "type": "GENERAL",
-        "page_url": "https://projects.ce.pdn.ac.lk/4yp/",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
-    },
     "3yp": {
         "code": "3yp",
         "title": "Cyber-Physical Systems Projects",
@@ -14,6 +6,14 @@
         "type": "GENERAL",
         "page_url": "https://projects.ce.pdn.ac.lk/3yp/",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+    },
+    "4yp": {
+        "code": "4yp",
+        "title": "Undergraduate Research Projects",
+        "description": "Research projects carried out by final year Computer Engineering students as part of coursework",
+        "type": "GENERAL",
+        "page_url": "https://projects.ce.pdn.ac.lk/4yp/",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
     },
     "6sp": {
         "code": "6sp",
@@ -23,13 +23,21 @@
         "page_url": "https://projects.ce.pdn.ac.lk/6sp/",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/6sp/"
     },
-    "co326": {
-        "code": "co326",
-        "title": "Industrial Automation Projects (CO326)",
-        "description": "This section contains projects conducted as a partial requirement to complete the course CO326. The timeline for the project is semester 6 (second semester of the third year) of the undergraduate. The main objective of this is to give students a hand on experience of Industrial Communication Networks.",
+    "co328": {
+        "code": "co328",
+        "title": "Software Engineering Projects (CO328)",
+        "description": "This section contains projects conducted as a partial requirement to complete the course CO328 - Software Engineering. Usually, these projects are conducted by groups of 3 students. The course focus on using software architectures and software project management experience.",
         "type": "COURSE",
-        "page_url": "https://projects.ce.pdn.ac.lk/co326/",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co326/"
+        "page_url": "https://projects.ce.pdn.ac.lk/co328/",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co328/"
+    },
+    "co5460": {
+        "code": "co5460",
+        "title": "Computer Vision Projects (CO5460)",
+        "description": "This section contains projects conducted as a partial requirement to complete the course CO5460 - Computer Vision",
+        "type": "COURSE",
+        "page_url": "https://projects.ce.pdn.ac.lk/co5460/",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co5460/"
     },
     "co502": {
         "code": "co502",
@@ -38,6 +46,62 @@
         "type": "COURSE",
         "page_url": "https://projects.ce.pdn.ac.lk/co502/",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co502/"
+    },
+    "co523": {
+        "code": "co523",
+        "title": "Programming Languages (CO523)",
+        "description": "This section contains projects conducted as a partial requirement to complete the course CO523 - Programming Languages. The projects are designed to provide hands-on experience with various programming languages and paradigms, allowing students to apply theoretical concepts in practical scenarios. Each project focuses on different aspects of programming languages, such as syntax, semantics, and implementation techniques.",
+        "type": "COURSE",
+        "page_url": "https://projects.ce.pdn.ac.lk/co523/",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co523/"
+    },
+    "co2060": {
+        "code": "co2060",
+        "title": "Software Systems Design Project (CO2060)",
+        "description": "Software Systems Design Project is a structured project experience that enables students to design and develop a complete software system. It emphasizes applying fundamental software engineering principles through hands-on work.",
+        "type": "COURSE",
+        "page_url": "https://projects.ce.pdn.ac.lk/co2060/",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/"
+    },
+    "co543": {
+        "code": "co543",
+        "title": "Image Processing Projects (CO543)",
+        "description": "This section contains projects conducted as a partial requirement to complete the course CO543 - Image Processing",
+        "type": "COURSE",
+        "page_url": "https://projects.ce.pdn.ac.lk/co543/",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co543/"
+    },
+    "co226": {
+        "code": "co226",
+        "title": "Database Projects (CO226)",
+        "description": "This section contains projects conducted as a partial requirement to complete the course CO226 - Database Systems. Usually, these projects are conducted by groups of 3 students. The course focuses on database systems and students are required to develop a database management system for the project",
+        "type": "COURSE",
+        "page_url": "https://projects.ce.pdn.ac.lk/co226/",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/"
+    },
+    "co225": {
+        "code": "co225",
+        "title": "Software Constructions Projects (CO225)",
+        "description": "This section contains projects conducted as a partial requirement to complete the course CO225 - Software Constructions. There are primarily two types of applications developed: web applications and mobile applications. Both of these application types are based on the Java programming language.",
+        "type": "COURSE",
+        "page_url": "https://projects.ce.pdn.ac.lk/co225/",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co225/"
+    },
+    "co544": {
+        "code": "co544",
+        "title": "Machine Learning Projects (CO544)",
+        "description": "",
+        "type": "COURSE",
+        "page_url": "https://projects.ce.pdn.ac.lk/co544/",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co544/"
+    },
+    "co326": {
+        "code": "co326",
+        "title": "Industrial Automation Projects (CO326)",
+        "description": "This section contains projects conducted as a partial requirement to complete the course CO326. The timeline for the project is semester 6 (second semester of the third year) of the undergraduate. The main objective of this is to give students a hand on experience of Industrial Communication Networks.",
+        "type": "COURSE",
+        "page_url": "https://projects.ce.pdn.ac.lk/co326/",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co326/"
     },
     "co528": {
         "code": "co528",
@@ -62,69 +126,5 @@
         "type": "COURSE",
         "page_url": "https://projects.ce.pdn.ac.lk/co542/",
         "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/"
-    },
-    "co5460": {
-        "code": "co5460",
-        "title": "Computer Vision Projects (CO5460)",
-        "description": "This section contains projects conducted as a partial requirement to complete the course CO5460 - Computer Vision",
-        "type": "COURSE",
-        "page_url": "https://projects.ce.pdn.ac.lk/co5460/",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co5460/"
-    },
-    "co543": {
-        "code": "co543",
-        "title": "Image Processing Projects (CO543)",
-        "description": "This section contains projects conducted as a partial requirement to complete the course CO543 - Image Processing",
-        "type": "COURSE",
-        "page_url": "https://projects.ce.pdn.ac.lk/co543/",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co543/"
-    },
-    "co328": {
-        "code": "co328",
-        "title": "Software Engineering Projects (CO328)",
-        "description": "This section contains projects conducted as a partial requirement to complete the course CO328 - Software Engineering. Usually, these projects are conducted by groups of 3 students. The course focus on using software architectures and software project management experience.",
-        "type": "COURSE",
-        "page_url": "https://projects.ce.pdn.ac.lk/co328/",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co328/"
-    },
-    "co2060": {
-        "code": "co2060",
-        "title": "Software Systems Design Project (CO2060)",
-        "description": "Software Systems Design Project is a structured project experience that enables students to design and develop a complete software system. It emphasizes applying fundamental software engineering principles through hands-on work.",
-        "type": "COURSE",
-        "page_url": "https://projects.ce.pdn.ac.lk/co2060/",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/"
-    },
-    "co225": {
-        "code": "co225",
-        "title": "Software Constructions Projects (CO225)",
-        "description": "This section contains projects conducted as a partial requirement to complete the course CO225 - Software Constructions. There are primarily two types of applications developed: web applications and mobile applications. Both of these application types are based on the Java programming language.",
-        "type": "COURSE",
-        "page_url": "https://projects.ce.pdn.ac.lk/co225/",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co225/"
-    },
-    "co226": {
-        "code": "co226",
-        "title": "Database Projects (CO226)",
-        "description": "This section contains projects conducted as a partial requirement to complete the course CO226 - Database Systems. Usually, these projects are conducted by groups of 3 students. The course focuses on database systems and students are required to develop a database management system for the project",
-        "type": "COURSE",
-        "page_url": "https://projects.ce.pdn.ac.lk/co226/",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/"
-    },
-    "co544": {
-        "code": "co544",
-        "title": "Machine Learning Projects (CO544)",
-        "description": "",
-        "type": "COURSE",
-        "page_url": "https://projects.ce.pdn.ac.lk/co544/",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co544/"
-    },
-    "co523": {
-        "code": "co523",
-        "title": "Programming Languages (CO523)",
-        "description": "This section contains projects conducted as a partial requirement to complete the course CO523 - Programming Languages. The projects are designed to provide hands-on experience with various programming languages and paradigms, allowing students to apply theoretical concepts in practical scenarios. Each project focuses on different aspects of programming languages, such as syntax, semantics, and implementation techniques.",
-        "type": "COURSE",
-        "page_url": "https://projects.ce.pdn.ac.lk/co523/",
-        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co523/"
     }
 }
